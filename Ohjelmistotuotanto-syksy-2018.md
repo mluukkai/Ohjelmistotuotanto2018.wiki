@@ -12,7 +12,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 ## Ajankohtaista
 
-* Kurssin ensimmäisen viikon (29.10-4.11) ainoa luento [youtubessa](https://www.youtube.com/watch?v=r6b8yTNKdtE&t=3515s)
+* Kurssin ensimmäisen viikon (29.10-4.11) ainoa luento [youtubessa](https://youtu.be/r6b8yTNKdtE)
 * Kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
@@ -20,13 +20,13 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 ## Linkkejä
 
 * luentokalvot [1](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/kalvot/luento1.pdf?raw=true) 
-  * viikon 1 ainoa luento [youtubessa](https://www.youtube.com/watch?v=r6b8yTNKdtE&t=3515s)
+  * viikon 1 ainoa luento [youtubessa](https://youtu.be/r6b8yTNKdtE)
 * laskarit: [1](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/1.md) [2](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/2.md) 
 * tehtävien palautus https://studies.cs.helsinki.fi/courses/ohtu2018
 
 ## Viikko 1
 
-### luento 1: [videoluento](https://www.youtube.com/watch?v=r6b8yTNKdtE&t=3515s)
+### luento 1: [videoluento](https://youtu.be/r6b8yTNKdtE)
 
 * aiheina
   * johdanto, ohjelmistoprosessin vaiheet, prosessimallit
