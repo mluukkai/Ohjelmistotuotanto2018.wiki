@@ -12,6 +12,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 ## Ajankohtaista
 
+* Kurssin ensimmäinen luento [youtubessa](https://www.youtube.com/watch?v=r6b8yTNKdtE&t=3515s)
 * Kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
@@ -19,6 +20,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 ## Linkkejä
 
 * luentokalvot [1](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/kalvot/luento1.pdf?raw=true) 
+* ensimmäinen luento [youtubessa](https://www.youtube.com/watch?v=r6b8yTNKdtE&t=3515s)
 * laskarit: [1](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/1.md) 
 * tehtävien palautus https://studies.cs.helsinki.fi/courses/ohtu2018
 
