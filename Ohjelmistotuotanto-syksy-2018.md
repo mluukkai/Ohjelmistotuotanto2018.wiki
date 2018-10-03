@@ -42,6 +42,8 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 * [tehtävät](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/1.md) deadline su 4.11. klo 23.59
 
+Ohjausta tehtävien tekoon tiistaina ja torstaina klo 15-17 salissa BK107
+
 ## Viikko 2
 
 ### luento 2: ma 5.11. CK112 klo 12-14 
