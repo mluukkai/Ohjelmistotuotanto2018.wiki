@@ -74,7 +74,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
   * Rasmussen: The Agile Samurai, luvut 6-8
   * [http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/](http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/)
 
-### luento 4: ajankohtaa ei päätetty
+### luento 4: to 8.11. 16-18 klo B123
 
 * aiheina
   * vaatimusmäärittely
