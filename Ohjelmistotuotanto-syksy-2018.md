@@ -279,7 +279,10 @@ Lisätietoa miniprojektista
 
 ### miniprojekti, loppudemot (samalla sprintin 4 demo)
 
-* jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen. Toinen tilaisuuksista järjestetään ti klo 12-14, toisen ajankohta ilmoitetaan myöhemmin
+* Jokainen ryhmä osallistuu yhteen noin 2 tunnin kestoiseen demotilaisuuteen. 
+* Tilaisuudet pidetään
+  * tiistaina 11.12 klo 12-14 salissa CK112
+  * torstaina 13.12 klo 16-18 salissa B123
 
 ## kurssikoe
 
