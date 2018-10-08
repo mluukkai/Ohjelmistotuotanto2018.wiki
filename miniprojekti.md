@@ -61,7 +61,7 @@
   * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
   * tilaisuuksia järjestetään kaksi:
     * tiistaina 11.12 klo 12-14 salissa CK112
-    * torstaina 13.12 klo 16-18 salissa B123
+    * torstaina 13.12 klo 16-18 salissa CK112
 
 ## Toteutettava ohjelmisto
 
