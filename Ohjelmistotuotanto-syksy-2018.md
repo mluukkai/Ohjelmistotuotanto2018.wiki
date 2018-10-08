@@ -13,6 +13,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 ## Ajankohtaista
 
 * Kurssin ensimmäisen viikon (29.10-4.11) ainoa luento [youtubessa](https://youtu.be/r6b8yTNKdtE)
+  * video myös katsotaan ma 29.10 klo 12-14 salissa CK112 minne kannattaa tulla erityisesti jos on jotain kysyttävää kurssin suoritustavasta
 * Ensimmäisen viikon paja tiistaina 30.10 ja torstaina 2.11 klo 15-17 salissa BK107
 * Kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
@@ -28,6 +29,8 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 ## Viikko 1
 
 ### luento 1: [videoluento](https://youtu.be/r6b8yTNKdtE)
+
+Video myös katsotaan ma 29.10 klo 12-14 salissa CK112 minne kannattaa tulla erityisesti jos on jotain kysyttävää kurssin suoritustavasta.
 
 * aiheina
   * johdanto, ohjelmistoprosessin vaiheet, prosessimallit
