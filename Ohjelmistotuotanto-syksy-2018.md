@@ -158,9 +158,12 @@ Ohjausta tehtävien tekoon tiistaina ja torstaina klo 15-17 salissa BK107
 
 ## miniprojektin aloitustilaisuudet
 
-_Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
+_Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen. Valmiiksi muodostettujen ryhmien tulee ilmoittautua tilaisuuksiin. Ilmoittautumislomake tulossa tänne 5.11 alkavalla viikolla.
 
-*Aloitustilaisuuksien ajankohta ilmoitetaan myöhemmin*
+Tilaisuudet pidetään
+- tiistaina 13.11 klo 14-16
+- keskiviikkona 14.11 klo 14-16
+- torstaina 15.11 klo 12-14
 
 Lisätietoa miniprojektista
 *  https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/miniprojekti
