@@ -16,7 +16,9 @@
 ## Ryhmän muodostaminen
 
 * Ryhmä muodostetaan "spontaanisti" tai tulemalla paikalle johonkin miniprojektien aloitustilaisuuteen
-  * aloitustilaisuuksien ajat kerrotaan myöhemmin
+  * tiistaina 13.11 klo 14-16
+  * keskiviikkona 14.11 klo 14-16
+  * torstaina 15.11 klo 12-14
 * Jokaisen _tulee osallistua yhteen tilaisuuteen_. Paikalla on oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
 * kun tulet asiakastapaamiseen, sinun on syytä tuntea viikkojen 1-2 luennoilla käsitellyt asiat: 
   * scrum
