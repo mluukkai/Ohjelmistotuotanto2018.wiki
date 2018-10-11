@@ -15,7 +15,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 * Kurssin ensimmäisen viikon (29.10-4.11) ainoa luento [youtubessa](https://youtu.be/r6b8yTNKdtE)
   * video myös katsotaan ma 29.10 klo 12-14 salissa CK112 minne kannattaa tulla erityisesti jos on jotain kysyttävää kurssin suoritustavasta
 * Ensimmäisen viikon paja tiistaina 30.10 ja torstaina 2.11 klo 15-17 salissa BK107
-  * Ainakin toinen paja-ajoista todennäköisesti muuttuu toisella viikolla. Jos olet aikeissa käydä pajassa, merkkaa seuravaan itsellesi sopivat paja-ajat seuraavaan https://doodle.com/poll/p3snhe7mahprrgtd
+  * Ainakin toinen paja-ajoista todennäköisesti muuttuu toiselta viikolta alkaen. Jos olet aikeissa käydä pajassa, merkkaa seuravaan itsellesi sopivat paja-ajat (viikoille 2-7):
 * Kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
