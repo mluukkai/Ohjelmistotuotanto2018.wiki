@@ -25,7 +25,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 * luentokalvot [1](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/kalvot/luento2.pdf?raw=true) 
   * viikon 1 ainoa luento [youtubessa](https://youtu.be/r6b8yTNKdtE)
 * laskarit: [1](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/1.md) [2](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/2.md) 
-* tehtävien palautus https://studies.cs.helsinki.fi/courses/ohtu2018
+* tehtävien palautus https://studies.cs.helsinki.fi/courses/#/ohtu2018
 
 ## Viikko 1
 
