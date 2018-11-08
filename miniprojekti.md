@@ -27,11 +27,6 @@
   * keskiviikkona 14.11 klo 14-16 B222
   * torstaina 15.11 klo 12-14 C323
 * Jokaisen _tulee osallistua yhteen tilaisuuteen_. Paikalla on oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
-* Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä osoitteeseen https://studies.cs.helsinki.fi/courses/#ohtu2018
-  * **yksi ryhmäläinen** kirjautuu järjestelmään, menee välilehdelle miniprojects
-    * luo projektin _create project_ -napista avautuvasta lomakkeesta
-    * ja jakaa muille ryhmäläisille luodin projektin id:n
-  * **muut ryhmäläiset** kirjautuvat järjestelmään ja liittyvät id:n avulla ryhmään _join project_ -napista avautuvasta lomakkeesta
 * kun tulet asiakastapaamiseen, sinun on syytä tuntea viikkojen 1-2 luennoilla käsitellyt asiat: 
   * scrum
   * sprintti
@@ -41,6 +36,13 @@
   * hyväksymäkriteeri
   * definition of done
 * tämä dokumentti on myös syytä lukea huolellisesti ennen asiakastapaamista
+* Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä osoitteeseen https://studies.cs.helsinki.fi/courses/#ohtu2018
+  * **yksi ryhmäläinen** kirjautuu järjestelmään, menee välilehdelle miniprojects
+    * luo projektin _create project_ -napista avautuvasta lomakkeesta
+    * ja jakaa muille ryhmäläisille luodin projektin id:n
+  * **muut ryhmäläiset** kirjautuvat järjestelmään ja liittyvät id:n avulla ryhmään _join project_ -napista avautuvasta lomakkeesta
+* Ryhmän tulee varata aika sprinttien 2-4 asiakastapaamisille
+  * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/1ZFRpTEJEKSqPoaHaDL1USOPMiqwNYXUtxe6V2xrXAYg/edit?usp=sharing)
 
 ## Työn eteneminen
 
