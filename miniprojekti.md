@@ -23,11 +23,15 @@
 ## Ryhmän muodostaminen
 
 * Ryhmä muodostetaan "spontaanisti" tai tulemalla paikalle johonkin miniprojektien aloitustilaisuuteen
-  - tiistaina 13.11 klo 14-16 B120
-  - keskiviikkona 14.11 klo 14-16 B222
-  - torstaina 15.11 klo 12-14 C323
+  * tiistaina 13.11 klo 14-16 B120
+  * keskiviikkona 14.11 klo 14-16 B222
+  * torstaina 15.11 klo 12-14 C323
 * Jokaisen _tulee osallistua yhteen tilaisuuteen_. Paikalla on oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen.
-  * Valmiiksi muodostettujen ryhmien tulee ilmoittautua tilaisuuksiin. Ilmoittautumislomake tulossa tänne 5.11 alkavalla viikolla.
+* Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä osoitteeseen https://studies.cs.helsinki.fi/courses/#ohtu2018
+  * **yksi ryhmäläinen** kirjautuu järjestelmään, menee välilehdelle miniprojects
+    * luo projektin _create project_ -napista avautuvasta lomakkeesta
+    * ja jakaa muille ryhmäläisille luodin projektin id:n
+  * **muut ryhmäläiset** kirjautuvat järjestelmään ja liittyvät id:n avulla ryhmään _join project_ -napista avautuvasta lomakkeesta
 * kun tulet asiakastapaamiseen, sinun on syytä tuntea viikkojen 1-2 luennoilla käsitellyt asiat: 
   * scrum
   * sprintti
