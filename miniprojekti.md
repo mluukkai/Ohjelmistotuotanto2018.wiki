@@ -1,12 +1,11 @@
 ## Ajankohtaista
 
 * Miniprojektien aloitustilaisuudet ovat
-  * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
-    * tiistaina 13.11 klo 14-16 B120
-    * keskiviikkona 14.11 klo 14-16 B222
-    * torstaina 15.11 klo 12-14 C323
-  * Osallistu yhteen tilaisuuteen. Paikalla oltava alusta loppuun. 
-  * **Jos olet jo muodostanut miniprojektiryhmän, kaikkien ryhmäläisten tulee osallistua samaan tilaisuuteen.**
+  * tiistaina 13.11 klo 14-16 B120
+  * keskiviikkona 14.11 klo 14-16 B222
+  * torstaina 15.11 klo 12-14 C323
+* Osallistu yhteen tilaisuuteen. Paikalla oltava alusta loppuun. 
+* **Jos olet jo muodostanut miniprojektiryhmän, kaikkien ryhmäläisten tulee osallistua samaan tilaisuuteen.**
 
 ## Johdanto
 
