@@ -156,7 +156,7 @@ Ohjausta tehtävien tekoon tiistaina ja torstaina klo 15-17 salissa BK107
 
 ## miniprojektin aloitustilaisuudet
 
-_Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen. Valmiiksi muodostettujen ryhmien tulee ilmoittautua tilaisuuksiin. Ilmoittautumislomake tulossa tänne 5.11 alkavalla viikolla.
+_Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen. 
 
 Tilaisuudet pidetään
 
