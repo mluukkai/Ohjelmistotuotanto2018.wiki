@@ -54,7 +54,7 @@
   * backlogien sisällöstä enemmän [täällä](https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/Miniprojekti#tekniset-ja-prosessiin-liittyvät-vaatimukset)
 * Sprintin 1 [arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2087/wiki/miniprojektin-arvosteluperusteet#ensimmäisen-sprintin-arvosteluperusteet) kannattaa lukea huolellisesti
 * ryhmät varaavat tapaamisen sprinttien 2-4 asiakastapaamisille
-  * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/1AZ95kE5PL5HmH3YYUgcY1SXuhrDzOfwzwwd1EdMGH7A/edit?usp=sharin)
+  * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/1ZFRpTEJEKSqPoaHaDL1USOPMiqwNYXUtxe6V2xrXAYg/edit?usp=sharing)
 
 ### viikko 4 (19-23.11.)
 
