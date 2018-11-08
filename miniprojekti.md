@@ -1,5 +1,14 @@
 ## Ajankohtaista
 
+* miniprojektien asiakastapaamisten ajat ja paikat näet [tehtäväpalautussovelluksen](https://studies.cs.helsinki.fi/ohtustats) miniprojektisivulta
+* miniprojektin loppudemot (samalla sprintin 4 demo)
+  * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
+    * tiistaina 13.11 klo 14-16 B120
+    * keskiviikkona 14.11 klo 14-16 B222
+    * torstaina 15.11 klo 12-14 C323
+  * jokaisen ryhmän tulee varata oma demoaikansa [täällä](https://docs.google.com/document/d/1qgU6ZnBXsnou339QpznZpsUdXJkMOwBWiee7YNqDDW0/edit?usp=sharing)
+  * erillistä asiakaspalaveria ei sprintin 4 päätteeksi enää järjestetä!
+
 ## Johdanto
 
 * Kurssin viikoilla 3-7 tehdään miniprojekti
