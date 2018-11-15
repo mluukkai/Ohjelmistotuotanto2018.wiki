@@ -12,11 +12,6 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 ## Ajankohtaista
 
-* miniprojektin aloitustilaisuudet
-- tiistaina 13.11 klo 14-16 B120
-- keskiviikkona 14.11 klo 14-16 B222
-- torstaina 15.11 klo 12-14 C323
-- _Osallistu yhteen tilasuuteen_. Paikalla oltava alusta loppuun. Jos olet jo muodostanut miniprojektiryhmän, kaikkien tulee osallistua samaan tilaisuuteen. 
 * Paja tiistaina ja torstaina klo 15-17 salissa BK107
   * Torstain 15.11. paja poikkeuksellisesti klo 14-16
 * Kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
