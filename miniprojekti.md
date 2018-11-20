@@ -1,13 +1,6 @@
 ## Ajankohtaista
 
-* Muistakaa rekisteröidä ryhmät osoitteeseen https://studies.cs.helsinki.fi/courses/#ohtu2018
-  * **yksi ryhmäläinen** kirjautuu järjestelmään, menee välilehdelle miniprojects
-    * luo projektin _create project_ -napista avautuvasta lomakkeesta
-    * ja jakaa muille ryhmäläisille luodin projektin id:n
-  * **muut ryhmäläiset** kirjautuvat järjestelmään ja liittyvät id:n avulla ryhmään _join project_ -napista avautuvasta lomakkeesta
-* ja varata ajat sprinttien 2-4 asiakastapaamisille [täältä](https://docs.google.com/document/d/1ZFRpTEJEKSqPoaHaDL1USOPMiqwNYXUtxe6V2xrXAYg/edit?usp=sharing)
-* Ryhmän nimen tulee olla sama docsissa ja palautussovelluksessa
-
+* koodaus jatkuu...
 
 ## Johdanto
 
