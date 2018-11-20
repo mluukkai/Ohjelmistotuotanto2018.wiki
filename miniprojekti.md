@@ -79,6 +79,7 @@
   * tilaisuuksia järjestetään kaksi:
     * tiistaina 11.12 klo 12-14 salissa CK112
     * torstaina 13.12 klo 16-18 salissa CK112
+  * varaa ryhmällesi aika [täältä(]https://docs.google.com/document/d/1ZFRpTEJEKSqPoaHaDL1USOPMiqwNYXUtxe6V2xrXAYg/edit#heading=h.pwfvfco2kgz)
 
 ## Toteutettava ohjelmisto
 
