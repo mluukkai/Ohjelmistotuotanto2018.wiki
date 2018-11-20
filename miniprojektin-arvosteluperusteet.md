@@ -1,5 +1,8 @@
 Miniprojektista saa maksimissaan 10 kurssipistettä (laskarit 10 pistettä ja koe 20 pistettä)
 
+* [ensimmäisen sprintin arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/miniprojektin-arvosteluperusteet#ensimm%C3%A4isen-sprintin-arvosteluperusteet)
+* [toisen sprintin arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/miniprojektin-arvosteluperusteet#sprintin-2-arvosteluperusteet)
+
 Miniprojektista saatavat kurssipisteet määräytyvät seuraavasti
 * jokaisesta sprintistä on jaossa **ryhmälle**  2.5 kurssipistettä
   * ensisijainen arvostelukriteeti on prosessin seuraaminen, tasainen eteneminen ja ohjelmaan toteutettujen ominaisuuksien laatu
