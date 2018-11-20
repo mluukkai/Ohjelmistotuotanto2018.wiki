@@ -1,6 +1,12 @@
 ## Ajankohtaista
 
-* koodaus jatkuu...
+* miniprojektien asiakastapaamisten ajat ja paikat näet [tehtävien palautussovelluksen](https://studies.cs.helsinki.fi/courses/#/ohtu2018) välilehdeltä miniprojekti
+* miniprojektin loppudemot (samalla sprintin 4 demo)
+  * jokainen ryhmä osallistuu yhteen noin 2 h kestoiseen demotilaisuuteen
+  * tilaisuuksia järjestetään kaksi:
+   * ti 11.12. 12-14 sali CK112
+   * to 13.12. 16-18 sali CK112
+  * jokaisen ryhmän tulee varata oma demoaikansa [täällä](https://docs.google.com/document/d/1ZFRpTEJEKSqPoaHaDL1USOPMiqwNYXUtxe6V2xrXAYg/edit#heading=h.pwfvfco2kgz)
 
 ## Johdanto
 
