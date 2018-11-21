@@ -4,7 +4,7 @@ luennot [1](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/kalvo
 
 [Oliosuunnittelu](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/web/oliosuunnittelu.md)
 
-laskarit [1](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/1.md) [2](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/2.md) [3](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/3.md) [4](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/4.md) [5](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/5.md)
+laskarit [1](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/1.md) [2](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/2.md) [3](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/3.md) [4](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/4.md) [5](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/5.md) [6](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/laskarit/6.md)
 
 [miniprojekti](https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/miniprojekti)
 * [arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/miniprojektin-arvosteluperusteet)
