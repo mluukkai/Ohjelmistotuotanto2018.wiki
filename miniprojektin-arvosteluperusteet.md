@@ -87,7 +87,7 @@ Sprintin maksimi on 2.5 pistettä.
 Samat vaatimukset kuin viime viikolla, mutta muutama lisävaatimus ja huomio:
 
 Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
-* (1p) Prosessi (backlogit, työ etenee tasaisesti, release) 1p
+* (1p) Prosessi (backlogit, työ etenee tasaisesti, release) 
   * Kaikki asiakkaan esittämät vaatimukset löytyvät backlogilta (Epics, User Stories, Acceptance criterias)
   * Product backlogissa jokaisesta storystä linkki cucumber-hyväksymiskriteereihin
   * Asiakkaalle demottavan sovellusversion mukainen release tehty githubiin
