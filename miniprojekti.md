@@ -7,6 +7,11 @@
     * ti 11.12. 12-14 sali CK112
     * to 13.12. 16-18 sali CK112
   * jokaisen ryhmän tulee varata oma demoaikansa [täällä](https://docs.google.com/document/d/1ZFRpTEJEKSqPoaHaDL1USOPMiqwNYXUtxe6V2xrXAYg/edit#heading=h.pwfvfco2kgz)
+* Itsenäisyyspäivän (6.12) asiakastapaamiset on siirretty keskiviikolle 5.12 seuraavasti:
+  * Team Fibonacci: klo 10:30 - 11:00 luokassa C221
+  * makeyourmark: klo 11:00 - 11:30 luokassa C221
+  * Pöhinä Oy: klo 12:30 - 13:00 luokassa C221
+  * ryhmäryhmä: klo 13:00 - 13:30 luokassa C221
 
 ## Johdanto
 
