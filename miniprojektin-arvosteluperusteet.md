@@ -1,7 +1,7 @@
 Miniprojektista saa maksimissaan 10 kurssipistettä (laskarit 10 pistettä ja koe 20 pistettä)
 
-* [toisen sprintin arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/miniprojektin-arvosteluperusteet#sprintin-2-arvosteluperusteet)
 * [kolmannen sprintin arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/miniprojektin-arvosteluperusteet#sprintin-3-arvosteluperusteet)
+* [neljännen sprintin arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/miniprojektin-arvosteluperusteet#sprintin-4-arvosteluperusteet)
 
 Miniprojektista saatavat kurssipisteet määräytyvät seuraavasti
 * jokaisesta sprintistä on jaossa **ryhmälle**  2.5 kurssipistettä
@@ -103,6 +103,20 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
   * Demon pitäjä sovittu etukäteen
   * Demot esittelevät sprinttiin valitut User Storyt hyväksymiskriteereineen
   * Testidatassa _asdfasdf, 1234, matti meikäläinen_ jne. puppudata kielletty
+
+## Sprintin 4 arvosteluperusteet
+
+* Tiimin ilmoittauduttava loppudemoon!
+* (0,5p) Prosessi (backlogit, työ etenee tasaisesti, release)
+  * _samat vaatimukset kuin viime viikolla_
+* (0,75p) Koodi, käytänteet, testaus ja jatkuva integraatio
+  * _samat vaatimukset kuin viime viikolla_
+* (0.75p) Koodin sisäinen laatu
+  * Luennolla 8 käsitellyt laatuattribuutit eli
+  * kapselointi, koheesio, riippuvuuksien vähäisyys, toisteettomuus, testattavuus, selkeys
+* (0.5p) Demoon valmistauduttu hyvin
+  * _samat vaatimukset kuin viime viikolla_
+
 
 ## varmista, että commitisi näkyvät githubissa oikein
 
