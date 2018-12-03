@@ -112,8 +112,7 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
 * (0,75p) Koodi, käytänteet, testaus ja jatkuva integraatio
   * _samat vaatimukset kuin viime viikolla_
 * (0.75p) Koodin sisäinen laatu
-  * Luennolla 8 käsitellyt laatuattribuutit eli
-  * kapselointi, koheesio, riippuvuuksien vähäisyys, toisteettomuus, testattavuus, selkeys
+  * Projektin koodi heijastaa luennolla 8 ja [oliosuunnittelumateriaalissa](https://github.com/mluukkai/ohjelmistotuotanto2018/blob/master/web/oliosuunnittelu.md) läpikäytyjä koodin laatuattribuutteja (kapselointi, koheesio, riippuvuuksien vähäisyys, toisteettomuus, testattavuus, selkeys)
 * (0.5p) Demoon valmistauduttu hyvin
   * _samat vaatimukset kuin viime viikolla_
 
