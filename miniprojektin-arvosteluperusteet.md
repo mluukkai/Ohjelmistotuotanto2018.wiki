@@ -91,8 +91,8 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
   * Kaikki asiakkaan esittämät vaatimukset löytyvät backlogilta (Epics, User Stories, Acceptance criterias)
   * Product backlogissa jokaisesta storystä linkki cucumber-hyväksymiskriteereihin
   * Asiakkaalle demottavan sovellusversion mukainen release tehty githubiin
-  * Jos sovellus suoritetaan komentoriviltä, tulee käynnistysohjeen kertoa mistä löytyy ohjelman uusimman version _jar_-tiedosto 
-  * Jos kyse web-sovelluksesta, riittää sovelluksen osoite
+    * Jos sovellus suoritetaan komentoriviltä, tulee käynnistysohjeen kertoa mistä löytyy ohjelman uusimman version _jar_-tiedosto 
+    * Jos kyse web-sovelluksesta, riittää sovelluksen osoite
 * (1p) Koodi, käytänteet, testaus ja jatkuva integraatio
   * Sovellus on tuotannossa. Master branch = tuotanto. Pushaus masteriin ei saa rikkoa testejä.
   * Testauskattavuus riittävällä tasolla
