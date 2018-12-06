@@ -88,7 +88,7 @@ Samat vaatimukset kuin viime viikolla, mutta muutama lisävaatimus ja huomio:
 
 Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
 * (1p) Prosessi (backlogit, työ etenee tasaisesti, release) 
-  * Kaikki asiakkaan esittämät vaatimukset löytyvät backlogilta (Epics, User Stories, Acceptance criterias)
+  * Kaikki asiakkaan esittämät vaatimukset löytyvät backlogilta (User Stories, Acceptance criterias)
   * Product backlogissa jokaisesta storystä linkki cucumber-hyväksymiskriteereihin
   * Asiakkaalle demottavan sovellusversion mukainen release tehty githubiin
     * Jos sovellus suoritetaan komentoriviltä, tulee käynnistysohjeen kertoa mistä löytyy ohjelman uusimman version _jar_-tiedosto 
