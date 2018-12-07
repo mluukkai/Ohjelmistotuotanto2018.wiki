@@ -2,6 +2,7 @@ Miniprojektista saa maksimissaan 10 kurssipistettä (laskarit 10 pistettä ja ko
 
 * [kolmannen sprintin arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/miniprojektin-arvosteluperusteet#sprintin-3-arvosteluperusteet)
 * [neljännen sprintin arvosteluperusteet](https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/miniprojektin-arvosteluperusteet#sprintin-4-arvosteluperusteet)
+* [lopputoimet](https://github.com/mluukkai/ohjelmistotuotanto2018/wiki/miniprojektin-arvosteluperusteet#lopputoimenpiteet)
 
 Miniprojektista saatavat kurssipisteet määräytyvät seuraavasti
 * jokaisesta sprintistä on jaossa **ryhmälle**  2.5 kurssipistettä
@@ -116,6 +117,25 @@ Jaossa on 2.5 kurssipistettä. Pisteytys jakautuu seuraavasti:
 * (0.5p) Demoon valmistauduttu hyvin
   * _samat vaatimukset kuin viime viikolla_
 
+## Lopputoimenpiteet
+
+
+### vertaispalaute
+
+* Arvosteluperusteiden alussa mainittu henkilökohtainen pisteytys perustuu mm. vertaispalautteeseen
+* Jokaisen ryhmäläisen tulee antaa vertaispalaute viimeistään ma 17.12. klo 23:59
+  * Vertaispalautteen antamattomuus johtaa automaattisesti jokaisesta sprintistä -1 henkilökohtaiseen pistemenetykseen
+* vertaispalautteen antaminen tapahtuu [tehtävänpalautussovelluksen](https://studies.cs.helsinki.fi/courses/#/ohtu2018/miniproject) miniproject-tabissa
+
+### Vertaispalautteen lisäksi ryhmä laatii projektin kulusta pienen raportin (noin 2 sivua)
+
+*  kerrataan jokaisen sprintin aikana kohdatut ongelmat (prosessiin-, projektityöskentelyyn- ja teknisiin asioihin liittyvät)
+* mikä sujui projektissa hyvin, mitä pitäisi parantaa seuraavaa kertaa varten
+* mitä asioita opitte, mitä asioita olisitte halunneet oppia, mikä tuntui turhalta
+* jos raportti puuttuu: -2p
+* raportti palautetaan lisäämällä raporttiin linkki projektin Githubin Readme:hen
+* raportista tulee ilmetä jokaisen projektiin osallistuneen nimi
+* **raportin deadline 22.12. klo 23.59**
 
 ## varmista, että commitisi näkyvät githubissa oikein
 
