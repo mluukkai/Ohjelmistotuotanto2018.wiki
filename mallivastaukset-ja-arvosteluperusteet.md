@@ -14,15 +14,18 @@ Tehtävän arvioinut Kalle Ilves. Omasta arvioinnista voi tarvittaessa kysyä ka
 
 **Scrumin taustaperiaatteena on myös adaptation eli mukauttaminen. Mitä tällä tarkoitetaan? Kerro miten Scrum pyrkii edesauttamaan mukauttamista. (2p)**
 
-Tarkoittaa mahdollisuutta mukautua tarvittavalla tavalla toteutettavan ohjelmiston muuttuviin vaatimuksiin ja työtapoihin tarkkailun perusteella. Esim. pystytään parantamaan työskentelytapoja retrospektiivissä saadun palautteen perusteella, tai pystytään tekemään muutoksia toteutettavaan ohjelmistoon sprint planning tapaamisten perusteella (Mitä tällä tarkoitetaan 1p)
+- Tarkoittaa mahdollisuutta mukautua tarvittavalla tavalla toteutettavan ohjelmiston muuttuviin vaatimuksiin ja työtapoihin tarkkailun perusteella. Esim. pystytään parantamaan työskentelytapoja retrospektiivissä saadun palautteen perusteella, tai pystytään tekemään muutoksia toteutettavaan ohjelmistoon sprint planning tapaamisten perusteella (Mitä tällä tarkoitetaan 1p)
 
-0,5p per maininta, max 1p:
-Scrumin artefaktien tarkkailun pohjalta tehtävä mukautuminen, esim. mukautuva sprint backlog
-Scrumin aktiviteettien sisällä tapahtuvan tarkkailun pohjalta tehtävä mukautuminen, esim. retrospektiivi
-Työn jaksottaminen sprinteiksi mahdollistaa mukautumisen sprinttien välissä 
-Kurssilla todetaan että hyvä product backlog on DEEP. Kerro mitä näistä tarkoittavat D eli detailed appropriately ja E eli emergent. (2p)
-D, eli detailed appropriately: Backlogin prioriteeteiltaan korkeimpien eli pian toteutettavaksi otettavien User Storyjen kannattaa olla suhteellisen pieniä ja näin tarkemmin estimoituja. Alemman prioriteetin User Storyt voivat vielä olla isompia ja karkeammin estimoituja (1p)
-E, eli emergent: Product backlog kehittyy ja sen sisältö vaihtelee tiheästi. Uusia vaatimuksia tulee asiakas- ja käyttäjäpalautteen pohjalta, jotka lisätään product backlogiin. Olemassaolevat vaatimukset muuttuvat, sekä uudelleen priorisoituvat ja määrittyvät jatkuvasti (1p)
+- 0,5p per maininta, max 1p:
+  - Scrumin artefaktien tarkkailun pohjalta tehtävä mukautuminen, esim. mukautuva sprint backlog
+  - Scrumin aktiviteettien sisällä tapahtuvan tarkkailun pohjalta tehtävä mukautuminen, esim. retrospektiivi
+  - Työn jaksottaminen sprinteiksi mahdollistaa mukautumisen sprinttien välissä 
+
+**Kurssilla todetaan että hyvä product backlog on DEEP. Kerro mitä näistä tarkoittavat D eli detailed appropriately ja E eli emergent. (2p)**
+
+- D, eli detailed appropriately: Backlogin prioriteeteiltaan korkeimpien eli pian toteutettavaksi otettavien User Storyjen kannattaa olla suhteellisen pieniä ja näin tarkemmin estimoituja. Alemman prioriteetin User Storyt voivat vielä olla isompia ja karkeammin estimoituja (1p)
+
+- E, eli emergent: Product backlog kehittyy ja sen sisältö vaihtelee tiheästi. Uusia vaatimuksia tulee asiakas- ja käyttäjäpalautteen pohjalta, jotka lisätään product backlogiin. Olemassaolevat vaatimukset muuttuvat, sekä uudelleen priorisoituvat ja määrittyvät jatkuvasti (1p)
 
 
 ## Tehtävä 2 (4p) 
