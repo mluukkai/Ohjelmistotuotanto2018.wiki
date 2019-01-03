@@ -12,7 +12,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 ## Ajankohtaista
 
-* [Kokeen]() korjaus etenee, tehtävät 1-3 on jo korjattu, tulokset [tässä]() 
+* [Kokeen](https://github.com/mluukkai/Ohjelmistotuotanto2018/blob/master/web/koe.pdf) korjaus etenee, tehtävät 1-3 on jo korjattu, tulokset [tässä](https://github.com/mluukkai/Ohjelmistotuotanto2018/blob/master/web/tulos123.pdf) 
   * [mallivastaukset ja arvosteluperusteet](https://github.com/mluukkai/Ohjelmistotuotanto2018/wiki/mallivastaukset-ja-arvosteluperusteet)
 * Kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
