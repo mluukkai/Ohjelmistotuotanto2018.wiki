@@ -78,7 +78,29 @@ Tehtävän arvioinut Matti Luukkainen. Omasta arvioinnista voi tarvittaessa kysy
 
 **(a) Mitä tarkoitetaan inkrementaalisella arkkitehtuurilla (incremental/evolutionary architecture/design)? Mitä etuja- ja haittoja inkrementaalisella arkkitehtuurilla on?**
 
+Arkiitehtuuri mietitään ja dokumentoidaan projektin alussa riittävällä tasolla, yleensä aika kevyesti. Lopullinen arkkitehtuuri valmistuu iteraatio iteraatiolta ohjelmiston valmistuessa. 0.5p
+
+Etuja: tiimi sitoutuu enemmän kuin ennakolta tehtyyn arkkitehtuuriin. Kun arkkitehtuuria ei tehdä liian aikaisin, saadaan todennäköisesti aikaan parempi arkkitehtuuri, sillä arkkitehtooniset päätökset tehdään vasta siinä vaiheessa kun tietoa ja ymmärrystä ongelma-alueeseen on saatu kerättyä. 
+
+0.5p
+
+Haittoja: vaatii kurinalaisuutta ja jos sitä ei ole, on suuri riski se että saadaan aikaan iso sotku. 
+
+0.5p
+
 **(b) Mitä tarkoitetaan mikropalveluarkkitehtuurilla (microservice)? Mitä etuja ja haittoja inkrementaalisella arkkitehtuurilla on?**
+
+Sovellus koostetaan useista autonomisista "yhden asian" hoitavista, verkon yli kommunikoivista palveluista.
+
+0.5p
+
+Etuja: sovellus voi olla helpompi skaalata, laajentaa ja ylläpitää. Toteutuksessa voidaan käyttää useita eri tekniikoita.
+
+0.5p
+
+Haasteita: Sovelluksen jakaminen järkeviksi palveluiksi on hankalaa. Sovelluksen operoiminen tuotannossa ja kehitysympäristössä on haastavaa. Debuggaus voi olla vaikeaa.
+
+0.5p
 
 **(c) Erääksi Lean-jätteeksi eli arvoa tuottamattomaksi asiaksi mainitaan välivarastointi. Mitä välivarastoinnilla tarkoitetaan ja miksi Lean luokittelee sen jätteeksi?**
 
