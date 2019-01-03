@@ -82,7 +82,7 @@ Arkiitehtuuri mietitään ja dokumentoidaan projektin alussa riittävällä taso
 
 Etuja: tiimi sitoutuu enemmän kuin ennakolta tehtyyn arkkitehtuuriin. Kun arkkitehtuuria ei tehdä liian aikaisin, saadaan todennäköisesti aikaan parempi arkkitehtuuri, sillä arkkitehtooniset päätökset tehdään vasta siinä vaiheessa kun tietoa ja ymmärrystä ongelma-alueeseen on saatu kerättyä. 
 
-0.5p
+1p
 
 Haittoja: vaatii kurinalaisuutta ja jos sitä ei ole, on suuri riski se että saadaan aikaan iso sotku. 
 
@@ -92,7 +92,7 @@ Haittoja: vaatii kurinalaisuutta ja jos sitä ei ole, on suuri riski se että sa
 
 Sovellus koostetaan useista autonomisista "yhden asian" hoitavista, verkon yli kommunikoivista palveluista.
 
-0.5p
+1p
 
 Etuja: sovellus voi olla helpompi skaalata, laajentaa ja ylläpitää. Toteutuksessa voidaan käyttää useita eri tekniikoita.
 
@@ -104,4 +104,18 @@ Haasteita: Sovelluksen jakaminen järkeviksi palveluiksi on hankalaa. Sovellukse
 
 **(c) Erääksi Lean-jätteeksi eli arvoa tuottamattomaksi asiaksi mainitaan välivarastointi. Mitä välivarastoinnilla tarkoitetaan ja miksi Lean luokittelee sen jätteeksi?**
 
+Osittain tehty ja varalta tehty työ. Esim. tuotteen valmistamiseen tehtävien komponenttien tekeminen valmiiksi ennakolta.
+
+Välivarastointi saattaa hidastaa vikojen löytymistä. Jos varastoon tehdyistä komponenteista löydetään vika vasta kun komponentteja tarvitaan oikeasti, voi olla että varastoon on ehditty tekemään suuri määrä viallisia komponentteja.
+
+Jos liiketoimintaympäristö muuttuu, saattaa käydä niin että varastoon tehtyjä komponentteja ei enää tarvita.
+
+Ohjelmistotuotannossa välivarastointia ovat esim. liian aikaisin tehtävät tarkat vaatimukset tai ennen ohjelmointia tehty tarkka arkkitehtuurisuunnittelu.
+
+0.5p
+
 **(d) Millä menetelmillä Lean-tuotanto pyrkii eliminoimaan välivarastoinnin?**
+
+Pull-järjestelmillä ja Just in time -tuotannolla. Eli tuotanto aloitetaan vasta asiakkaan tilatessa tuotteen. Samaa periaatetta noudatetaan myös tuotannon sisällä, eli tuotteen valmistuksen edellyttämiä komponentteja ei tehd ä varalta, vaan ne tilataan vasta kun tuotteen valmistaminen niitä edellyttää. Kanban-järjestelmä toteuttaa pull-periaatteella toimivan tuotannonohjauksen. Ohjelmistotuotannossa WIP-rajoitteet hoitavat samaa asiaa.
+
+0.5 p
