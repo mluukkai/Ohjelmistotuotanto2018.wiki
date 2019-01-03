@@ -75,3 +75,11 @@ Tutkivalla testaamisella tarkoitetaan manuaalista testaamista, missä testaaja p
 ## Tehtävä 4 (6p) 
 
 Tehtävän arvioinut Matti Luukkainen. Omasta arvioinnista voi tarvittaessa kysyä matti.luukkainen@helsinki.fi tai telegrammissa. 
+
+**(a) Mitä tarkoitetaan inkrementaalisella arkkitehtuurilla (incremental/evolutionary architecture/design)? Mitä etuja- ja haittoja inkrementaalisella arkkitehtuurilla on?**
+
+**(b) Mitä tarkoitetaan mikropalveluarkkitehtuurilla (microservice)? Mitä etuja ja haittoja inkrementaalisella arkkitehtuurilla on?**
+
+**(c) Erääksi Lean-jätteeksi eli arvoa tuottamattomaksi asiaksi mainitaan välivarastointi. Mitä välivarastoinnilla tarkoitetaan ja miksi Lean luokittelee sen jätteeksi?**
+
+**(d) Millä menetelmillä Lean-tuotanto pyrkii eliminoimaan välivarastoinnin?**
