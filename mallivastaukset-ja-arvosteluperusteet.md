@@ -6,7 +6,7 @@ Tehtävän arvioinut Kalle Ilves. Omasta arvioinnista voi tarvittaessa kysyä ka
 
 Tehtävän arvioinut Niko Koivumäki. Omasta arvioinnista voi tarvittaessa kysyä niko.koivimaki@helsinki.fi
 
-### (a) Ohjelmiston vaatimusten sanotaan jakautuvan toiminnallisiin ja ei-toiminnallisiin vaatimuksiin. Kerro mistä on kyse ja anna molemmista konkreettisia esimerkkejä.
+***(a) Ohjelmiston vaatimusten sanotaan jakautuvan toiminnallisiin ja ei-toiminnallisiin vaatimuksiin. Kerro mistä on kyse ja anna molemmista konkreettisia esimerkkejä.***
 
 + 0.75p : Toiminnalliset vaatimukset kertovat siitä mitä ohjelman tulee tehdä ja mitä sillä pitää voida tehdä. Toiminnalliset vaatimukset saadaan sidosryhmien edustajia haastattelemalla.
 + 0.75p : Ei toiminnallisilla vaatimukset kertovat siitä, että millä ehdoilla ohjelman tulee toimia. Ei toiminnalliset vaatimukset saadaan analysoimalla mahdollisia keskeisiä ristiriitoja ja toiminnallisten vaatimusten kattavuutta.
