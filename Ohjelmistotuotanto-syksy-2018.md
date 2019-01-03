@@ -12,8 +12,8 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 ## Ajankohtaista
 
-* Muista [ilmoittautua](https://courses.helsinki.fi/fi/TKT20006/126810287) 17.12 klo 9-12 pidettävään kurssikokeeseen
-* Paja tiistaina ja torstaina klo 15-17 salissa BK107
+* [Kokeen]() korjaus etenee, tehtävät 1-3 on jo korjattu, tulokset [tässä]() 
+  * [mallivastaukset ja arvosteluperusteet](https://github.com/mluukkai/Ohjelmistotuotanto2018/wiki/mallivastaukset-ja-arvosteluperusteet)
 * Kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
   * [Telegram](https://telegram.org/) on whatsappin/messengerin tyylinen ilmainen keskustelufoorumisovellus jota on mahollista käyttää selaimella, mobiililaitteilla ja windows/linux/osx-clienteillä
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
