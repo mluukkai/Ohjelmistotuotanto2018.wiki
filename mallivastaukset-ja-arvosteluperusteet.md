@@ -47,7 +47,7 @@ Tehtävän arvioinut Niko Koivumäki. Omasta arvioinnista voi tarvittaessa kysy�
 
 ## Tehtävä 3 (4p) 
 
-Tehtävän arvioinut Topi Laanti. Omasta arvioinnista voi tarvittaessa kysyä topi.laanti@helsinki.fi tai telegrammissa.
+Tehtävän arvioinut Topi Laanti. Omasta arvioinnista voi tarvittaessa kysyä topi.m.laanti@helsinki.fi tai telegrammissa.
 
 **Mitä tarkoitetaan testauksen tasoilla? (1p)**
 
