@@ -88,7 +88,7 @@ Haittoja: vaatii kurinalaisuutta ja jos sitä ei ole, on suuri riski se että sa
 
 0.5p
 
-**(b) Mitä tarkoitetaan mikropalveluarkkitehtuurilla (microservice)? Mitä etuja ja haittoja inkrementaalisella arkkitehtuurilla on?**
+**(b) Mitä tarkoitetaan mikropalveluarkkitehtuurilla (microservice)? Mitä etuja ja haittoja mikropalveluarkkitehtuurilla on?**
 
 Sovellus koostetaan useista autonomisista "yhden asian" hoitavista, verkon yli kommunikoivista palveluista.
 
