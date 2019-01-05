@@ -80,9 +80,11 @@ Tehtävän arvioinut Matti Luukkainen. Omasta arvioinnista voi tarvittaessa kysy
 
 Arkiitehtuuri mietitään ja dokumentoidaan projektin alussa riittävällä tasolla, yleensä aika kevyesti. Lopullinen arkkitehtuuri valmistuu iteraatio iteraatiolta ohjelmiston valmistuessa. 0.5p
 
+1p
+
 Etuja: tiimi sitoutuu enemmän kuin ennakolta tehtyyn arkkitehtuuriin. Kun arkkitehtuuria ei tehdä liian aikaisin, saadaan todennäköisesti aikaan parempi arkkitehtuuri, sillä arkkitehtooniset päätökset tehdään vasta siinä vaiheessa kun tietoa ja ymmärrystä ongelma-alueeseen on saatu kerättyä. 
 
-1p
+0.5p
 
 Haittoja: vaatii kurinalaisuutta ja jos sitä ei ole, on suuri riski se että saadaan aikaan iso sotku. 
 
