@@ -12,7 +12,7 @@ Kurssilta saatavissa yhteensä **7op (6+1)**, varaudu käyttämään kurssiin ai
 
 ## Ajankohtaista
 
-* [Koe](https://github.com/mluukkai/Ohjelmistotuotanto2018/blob/master/web/koe.pdf) korjattu, kurssin alustavat tulokset [tässä](https://github.com/mluukkai/Ohjelmistotuotanto2018/blob/master/web/tulos123.pdf) 
+* [Koe](https://github.com/mluukkai/Ohjelmistotuotanto2018/blob/master/web/koe.pdf) korjattu, kurssin alustavat tulokset [tässä](https://github.com/mluukkai/Ohjelmistotuotanto2018/blob/master/web/tulos.pdf) 
   * [mallivastaukset ja arvosteluperusteet](https://github.com/mluukkai/Ohjelmistotuotanto2018/wiki/mallivastaukset-ja-arvosteluperusteet)
   * jos haluat tietää tarkemmin kokeesi arvostelusta, ota suoraan yhteyttä tehtävän korjanneeseen henkilöön
 * Kurssilla on [Telegram](https://telegram.org/) kanava [https://telegram.me/ohjelmistotuotanto](https://telegram.me/ohjelmistotuotanto)
