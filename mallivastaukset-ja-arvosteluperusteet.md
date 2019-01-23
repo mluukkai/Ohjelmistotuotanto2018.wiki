@@ -30,7 +30,7 @@ Tehtävän arvioinut Kalle Ilves. Omasta arvioinnista voi tarvittaessa kysyä ka
 
 ## Tehtävä 2 (4p) 
 
-Tehtävän arvioinut Niko Koivumäki. Omasta arvioinnista voi tarvittaessa kysyä niko.koivumäki@helsinki.fi
+Tehtävän arvioinut Niko Koivumäki. Omasta arvioinnista voi tarvittaessa kysyä niko.koivumaki@helsinki.fi
 
 **(a) Ohjelmiston vaatimusten sanotaan jakautuvan toiminnallisiin ja ei-toiminnallisiin vaatimuksiin. Kerro mistä on kyse ja anna molemmista konkreettisia esimerkkejä.**
 
